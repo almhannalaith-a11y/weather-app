@@ -1,0 +1,39 @@
+.wrapper {
+  text-align: right;
+  background-color: #4E6CF1;
+  width: 100%;
+  border-radius: 0px 0px 30px 30px;
+  border: solid 4px rgb(233, 3, 3);
+  border-top: none;
+  padding: 10px;
+}
+.switch {
+  display: inline;
+  gap: 10px;
+  padding: 10px;
+  
+}
+.active {
+  color: rgb(167, 218, 237);
+}
+
+.inactive {
+  color: rgb(255, 255, 255);
+}
+
+@media only screen and (max-width: 475px) {
+  .wrapper {
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 335px) {
+  .wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .switch {
+    margin: 10px 0;
+  }
+}

@@ -1,0 +1,30 @@
+.wrapper {
+  display: flex;
+  background: white;
+  padding: 15px;
+  align-items: center;
+ background-color: #4E6CF1;
+ border-right: solid 1px #f9d3d3;
+}
+.container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.metric {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+.title {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #9c9c9c;
+}
+
+@media only screen and (max-width: 475px) {
+  .content {
+    grid-template-columns: 1fr 2fr;
+  }
+}
